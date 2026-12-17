@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sevinch — ayollar uchun kosmetika, pardoz vositalari, yuz kremlari va soch parvarishi mahsulotlari. Sifatli go'zallik mahsulotlari O'zbekiston bo'ylab.">
+  <title>Sevinch — Go'zallik do'koni | Kosmetika va pardoz vositalari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-left">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+        O'zbekiston bo'ylab yetkazib berish
+      </span>
+      <span class="topbar-right">Har kuni 9:00 — 21:00 &nbsp;|&nbsp; <a href="tel:+998901234567">+998 90 123 45 67</a></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Sevinch bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3C12 3 7.5 7.2 7.5 11.1C7.5 13.806 9.514 16 12 16C14.486 16 16.5 13.806 16.5 11.1C16.5 7.2 12 3 12 3Z" fill="#C97B84" fill-opacity="0.25" stroke="#C97B84" stroke-width="1.2"/>
+            <path d="M12 8C12 8 9.5 10.4 9.5 12.5C9.5 13.88 10.62 15 12 15C13.38 15 14.5 13.88 14.5 12.5C14.5 10.4 12 8 12 8Z" fill="#C97B84"/>
+            <path d="M6 20H18" stroke="#C97B84" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Sevinch</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
+        <a href="#home" class="nav-link">Bosh sahifa</a>
+        <a href="#mahsulotlar" class="nav-link">Mahsulotlar</a>
+        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
+        <a href="#aloqa" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="Savatchani ochish">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 8V6a6 6 0 1 1 12 0v2"/>
+            <path d="M3 8h18l-1 13H4L3 8Z"/>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-ambient hero-ambient-a" aria-hidden="true"></div>
+    <div class="hero-ambient hero-ambient-b" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          Sizning go'zalligingiz — bizning ilhomimiz
+        </p>
+        <h1 class="hero-title">Tabiiy go'zallikni <span class="hero-title-accent">kashf eting</span></h1>
+        <p class="hero-lead">Sevinch — ayollar uchun puxta tanlangan kosmetika, yuz kremlari va soch parvarishi mahsulotlari. Har bir mahsulot sizga o'ziga ishonch va nafislik baxsh etadi.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#mahsulotlar">Mahsulotlarni ko'rish</a>
+          <a class="btn btn-ghost" href="#aloqa">
+            <span>Biz bilan bog'lanish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-number">500+</span>
+            <span class="trust-label">Mamnun mijoz</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-number">100%</span>
+            <span class="trust-label">Sifat kafolati</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-number">24/7</span>
+            <span class="trust-label">Maslahat xizmati</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <div class="hero-image-glow" aria-hidden="true"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?q=80&w=900&auto=format&fit=crop" 
+            alt="Yuz parvarishi kremi va tabiiy kosmetika mahsulotlari" 
+            class="hero-image"
+            width="900"
+            height="1100"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <div class="hero-float-card hero-float-card-a">
+            <span class="float-icon" aria-hidden="true">✦</span>
+            <div>
+              <p class="float-title">Tabiiy tarkib</p>
+              <p class="float-sub">Terangiz uchun xavfsiz</p>
+            </div>
+          </div>
+          <div class="hero-float-card hero-float-card-b">
+            <p class="float-price-label">Bugungi taklif</p>
+            <p class="float-price">-20% <span>chegirma</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#mahsulotlar" aria-label="Pastga o'tish">
+      <span class="hero-scroll-line" aria-hidden="true"></span>
+      <span>Pastga</span>
+    </a>
+  </section>
+
+  <!-- Categories ribbon -->
+  <section class="ribbon" aria-label="Kategoriyalar">
+    <div class="container ribbon-inner">
+      <div class="ribbon-item">
+        <span class="ribbon-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-3 4-6 6.5-6 10a6 6 0 0 0 12 0c0-3.5-3-6-6-10Z"/><path d="M9 14c0 1.7 1.3 3 3 3"/></svg>
+        </span>
+        <span>Yuz kremlari</span>
+      </div>
+      <div class="ribbon-item">
+        <span class="ribbon-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/><circle cx="12" cy="12" r="2.5"/></svg>
+        </span>
+        <span>Pardoz vositalari</span>
+      </div>
+      <div class="ribbon-item">
+        <span class="ribbon-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5c-2 0-4 1.5-4 4.5 0 2 .8 3.2 2 4.2V20a1 1 0 0 0 1 1h2V5Z"/><path d="M15 5c2 0 4 1.5 4 4.5 0 2-.8 3.2-2 4.2V20a1 1 0 0 1-1 1h-2V5Z"/><path d="M9 5c0-1.1 1.3-2 3-2s3 .9 3 2"/></svg>
+        </span>
+        <span>Soch parvarishi</span>
+      </div>
+      <div class="ribbon-item">
+        <span class="ribbon-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M15 22v-4a3 3 0 0 0-6 0v4"/><path d="M2 12h20"/><path d="M12 2v10"/></svg>
+        </span>
+        <span>Sovg'a to'plamlari</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section products" id="mahsulotlar">
+    <div class="container">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Bizning kolleksiya</p>
+          <h2 class="section-title">Siz uchun tanlangan <span class="title-accent">mahsulotlar</span></h2>
+          <p class="section-lead">Har bir mahsulot sifat va xavfsizlik bo'yicha sinchkovlik bilan tanlangan. O'zingizga mosini toping.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Mahsulot kategoriyalari">
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Hammasi</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="krem">Yuz kremlari</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="pardoz">Pardoz vositalari</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="soch">Soch parvarishi</button>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+
+        <!-- 1. Krem -->
+        <article class="product-card" data-category="krem">
+          <div class="product-media">
+            <span class="product-badge">Yangi</span>
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop" alt="Namlantiruvchi yuz kremi idishida" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Namlantiruvchi yuz kremi" data-price="89000" aria-label="Namlantiruvchi yuz kremi ni savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Yuz kremi</p>
+            <h3 class="product-name">Namlantiruvchi yuz kremi</h3>
+            <p class="product-desc">Teringizni butun kun davomida yumshoq va namlab turadi.</p>
+            <div class="product-footer">
+              <p class="product-price">89 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">50 ml</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Krem -->
+        <article class="product-card" data-category="krem">
+          <div class="product-media">
+            <span class="product-badge badge-soft">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=800&auto=format&fit=crop" alt="Tungi tiklovchi yuz kremi" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Tungi tiklovchi krem" data-price="125000" aria-label="Tungi tiklovchi kremni savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Yuz kremi</p>
+            <h3 class="product-name">Tungi tiklovchi krem</h3>
+            <p class="product-desc">Tunda terani tiklaydi, ertalab yuzingiz yanada yangicha ko'rinadi.</p>
+            <div class="product-footer">
+              <p class="product-price">125 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">50 ml</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Krem -->
+        <article class="product-card" data-category="krem">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=800&auto=format&fit=crop" alt="Quyoshdan himoya qiluvchi krem SPF 50" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Quyoshdan himoya kremi SPF 50" data-price="98000" aria-label="Quyoshdan himoya kremini savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Yuz kremi</p>
+            <h3 class="product-name">Quyoshdan himoya kremi SPF 50</h3>
+            <p class="product-desc">Quyosh nurlaridan ishonchli himoya va engil namlantirish.</p>
+            <div class="product-footer">
+              <p class="product-price">98 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">75 ml</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Pardoz -->
+        <article class="product-card" data-category="pardoz">
+          <div class="product-media">
+            <span class="product-badge">Mashhur</span>
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=800&auto=format&fit=crop" alt="Mat pomada va lab bo'yog'i" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Mat pomada" data-price="75000" aria-label="Mat pomadani savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Pardoz vositasi</p>
+            <h3 class="product-name">Mat pomada</h3>
+            <p class="product-desc">Boy rang, yumshoq tekstura va uzoq vaqt saqlanuvchi natija.</p>
+            <div class="product-footer">
+              <p class="product-price">75 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">3.5 g</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Pardoz -->
+        <article class="product-card" data-category="pardoz">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=800&auto=format&fit=crop" alt="Yuz uchun pardoz palitrasi" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Yuz pardoz palitrasi" data-price="145000" aria-label="Yuz pardoz palitrasini savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Pardoz vositasi</p>
+            <h3 class="product-name">Yuz pardoz palitrasi</h3>
+            <p class="product-desc">Kundalik va bayramona obrazlar uchun mukammal ranglar to'plami.</p>
+            <div class="product-footer">
+              <p class="product-price">145 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">12 rang</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Soch -->
+        <article class="product-card" data-category="soch">
+          <div class="product-media">
+            <span class="product-badge badge-soft">Tabiiy</span>
+            <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=800&auto=format&fit=crop" alt="Argan moyli soch shampuni" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Argan moyli shampun" data-price="95000" aria-label="Argan moyli shampunni savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Soch parvarishi</p>
+            <h3 class="product-name">Argan moyli shampun</h3>
+            <p class="product-desc">Sochni muloyim tozalaydi, mayinlik va tabiiy yaltirash beradi.</p>
+            <div class="product-footer">
+              <p class="product-price">95 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">300 ml</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Soch -->
+        <article class="product-card" data-category="soch">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?q=80&w=800&auto=format&fit=crop" alt="Soch uchun tiklovchi niqob" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Tiklovchi soch niqobi" data-price="110000" aria-label="Tiklovchi soch niqobini savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Soch parvarishi</p>
+            <h3 class="product-name">Tiklovchi soch niqobi</h3>
+            <p class="product-desc">Shikastlangan sochlarni chuqur oziqlantiradi va mustahkamlaydi.</p>
+            <div class="product-footer">
+              <p class="product-price">110 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">250 ml</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Soch -->
+        <article class="product-card" data-category="soch">
+          <div class="product-media">
+            <span class="product-badge">Tavsiya</span>
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=800&auto=format&fit=crop" alt="Soch uchun oziqlantiruvchi serum yog'i" loading="lazy" width="800" height="1000">
+            <button class="quick-add" data-name="Soch uchun serum yog'i" data-price="85000" aria-label="Soch uchun serum yog'ini savatchaga qo'shish">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+              <span>Savatchaga</span>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Soch parvarishi</p>
+            <h3 class="product-name">Soch uchun serum yog'i</h3>
+            <p class="product-desc">Soch uchlarini oziqlantiradi, elektrlanish va quruqlikni kamaytiradi.</p>
+            <div class="product-footer">
+              <p class="product-price">85 000 <span class="price-currency">so'm</span></p>
+              <span class="product-volume">100 ml</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="products-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        Narxlar so'mda ko'rsatilgan. Buyurtma berish uchun mahsulotni savatchaga qo'shing yoki biz bilan bog'laning.
+      </p>
+    </div>
+  </section>
+
+  <!-- Benefits / Why us -->
+  <section class="section benefits" id="afzalliklar">
+    <div class="container benefits-inner">
+      <div class="benefits-visual">
+        <div class="benefits-image-wrap">
+          <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?q=80&w=900&auto=format&fit=crop" alt="Kosmetika mahsulotlari va pardoz vositalari" class="benefits-image" loading="lazy" width="900" height="1100">
+          <div class="benefits-note">
+            <p class="benefits-note-big">Sevinch</p>
+            <p class="benefits-note-small">Go'zallik — bu o'zingizga g'amxo'rlik</p>
+          </div>
+        </div>
+      </div>
+      <div class="benefits-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Nega aynan biz</p>
+        <h2 class="section-title">Sizga g'amxo'rlik qilamiz, <span class="title-accent">har bir tafsilotda</span></h2>
+        <p class="section-lead">Sevinch'da biz faqat chiroyli ko'rinishni emas, balki terangiz va sochingizning sog'lomligini ham o'ylaymiz.</p>
+
+        <div class="benefit-list">
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 12 2 2 4-5"/><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Sifatli va ishonchli</h3>
+              <p class="benefit-text">Har bir mahsulot tekshirilgan va sifat kafolati bilan taqdim etiladi.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Teraga xavfsiz tarkib</h3>
+              <p class="benefit-text">Yumshoq va ehtiyotkorlik bilan tanlangan tarkiblar sizning terangizni asraydi.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Tez yetkazib berish</h3>
+              <p class="benefit-text">O'zbekiston bo'ylab buyurtmangizni tez va ehtiyotkorlik bilan yetkazamiz.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Bepul maslahat</h3>
+              <p class="benefit-text">Qaysi mahsulot sizga mos kelishini bilmayapsizmi? Biz yordam beramiz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo banner -->
+  <section class="promo">
+    <div class="container promo-inner">
+      <div class="promo-copy">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span>Maxsus taklif</p>
+        <h2 class="promo-title">Birinchi buyurtmangizga <span class="promo-accent">10% chegirma</span></h2>
+        <p class="promo-text">Go'zallik sayohatingizni bugun boshlang. Savatchaga mahsulot qo'shing va buyurtma bering — biz siz bilan bog'lanamiz.</p>
+        <a class="btn btn-primary btn-light-text" href="#mahsulotlar">Xaridni boshlash</a>
+      </div>
+      <div class="promo-visual" aria-hidden="true">
+        <div class="promo-circle promo-circle-a"></div>
+        <div class="promo-circle promo-circle-b"></div>
+        <div class="promo-quote">
+          <span class="promo-quote-mark">“</span>
+          <p>Go'zallik — bu o'zingni yaxshi his qilishdan boshlanadi.</p>
+          <span class="promo-quote-sig">— Sevinch</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>Mijozlar fikri<span class="eyebrow-line" aria-hidden="true"></span></p>
+        <h2 class="section-title">Bizni <span class="title-accent">yaxshi ko'rishadi</span></h2>
+        <p class="section-lead">Mijozlarimizning ishonchi — biz uchun eng katta yutuq.</p>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 yulduz">★★★★★</div>
+          <p class="testimonial-text">“Yuz kremi juda yoqdi! Teram yumshoq va nam bo'lib qoldi. Yetkazib berish ham tez bo'ldi. Rahmat, Sevinch!”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar">D</span>
+            <div>
+              <p class="author-name">Dilnoza</p>
+              <p class="author-meta">Toshkent</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 yulduz">★★★★★</div>
+          <p class="testimonial-text">“Soch uchun serumni oldim, juda yaxshi natija berdi. Sochlarim silliq va yaltirab turadi. Albatta yana buyurtma beraman.”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar">M</span>
+            <div>
+              <p class="author-name">Madina</p>
+              <p class="author-meta">Samarqand</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 yulduz">★★★★★</div>
+          <p class="testimonial-text">“Pomada rangi aynan rasmdagidek keldi, sifati ham a'lo. Do'stlarimga ham tavsiya qildim. Xizmat juda yoqimli!”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar">S</span>
+            <div>
+              <p class="author-name">Sarvinoz</p>
+              <p class="author-meta">Farg'ona</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Order -->
+  <section class="section contact" id="aloqa">
+    <div class="container contact-inner">
+      <div class="contact-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Bog'lanish</p>
+        <h2 class="section-title">Buyurtma bering yoki <span class="title-accent">savol yo'llang</span></h2>
+        <p class="section-lead">Formani to'ldiring — biz tez orada siz bilan bog'lanamiz. Yoki quyidagi raqam orqali to'g'ridan-to'g'ri qo'ng'iroq qiling.</p>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Telefon</p>
+              <a class="contact-card-value" href="tel:+998901234567">+998 90 123 45 67</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Manzil</p>
+              <p class="contact-card-value">O'zbekiston bo'ylab yetkazib beramiz</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Ish vaqti</p>
+              <p class="contact-card-value">Har kuni: 9:00 — 21:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <p class="contact-socials-label">Ijtimoiy tarmoqlar:</p>
+          <div class="social-links">
+            <a class="social-link" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9l20-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="social-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a class="social-link" href="tel:+998901234567" aria-label="Telefon qo'ng'iroq">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="order-form" id="order-form" novalidate>
+          <h3 class="form-title">Buyurtma / xabar qoldirish</h3>
+          <p class="form-sub">Ma'lumotlaringizni qoldiring, biz sizga qayta qo'ng'iroq qilamiz.</p>
+
+          <div class="form-group">
+            <label class="form-label" for="name">Ismingiz</label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="Ismingizni kiriting" required autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">Telefon raqamingiz</label>
+            <input class="form-input" type="tel" id="phone" name="phone" placeholder="+998 90 123 45 67" required autocomplete="tel">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="product">Qaysi mahsulot sizni qiziqtirdi?</label>
+            <select class="form-input form-select" id="product" name="product">
+              <option value="">Mahsulotni tanlang (ixtiyoriy)</option>
+              <option value="Namlantiruvchi yuz kremi — 89 000 so'm">Namlantiruvchi yuz kremi — 89 000 so'm</option>
+              <option value="Tungi tiklovchi krem — 125 000 so'm">Tungi tiklovchi krem — 125 000 so'm</option>
+              <option value="Quyoshdan himoya kremi SPF 50 — 98 000 so'm">Quyoshdan himoya kremi SPF 50 — 98 000 so'm</option>
+              <option value="Mat pomada — 75 000 so'm">Mat pomada — 75 000 so'm</option>
+              <option value="Yuz pardoz palitrasi — 145 000 so'm">Yuz pardoz palitrasi — 145 000 so'm</option>
+              <option value="Argan moyli shampun — 95 000 so'm">Argan moyli shampun — 95 000 so'm</option>
+              <option value="Tiklovchi soch niqobi — 110 000 so'm">Tiklovchi soch niqobi — 110 000 so'm</option>
+              <option value="Soch uchun serum yog'i — 85 000 so'm">Soch uchun serum yog'i — 85 000 so'm</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Xabaringiz (ixtiyoriy)</label>
+            <textarea class="form-input form-textarea" id="message" name="message" rows="4" placeholder="Masalan: yetkazib berish manzili yoki savolingiz..."></textarea>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Buyurtma yuborish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+
+          <p class="form-note">Tugmani bosish orqali sizga qo'ng'iroq qilishimizga rozilik bildirasiz.</p>
+        </form>
+
+        <div class="form-success" id="form-success" aria-live="polite">
+          <div class="form-success-inner">
+            <div class="success-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 12 2 2 4-5"/><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
+            </div>
+            <h3 class="success-title">Rahmat! Buyurtmangiz qabul qilindi</h3>
+            <p class="success-text">Tez orada operatorimiz siz bilan bog'lanadi. Go'zalligingizga g'amxo'rlik qilishni bizga ishonganingiz uchun rahmat.</p>
+            <div class="success-summary" id="success-summary"></div>
+            <button type="button" class="btn btn-ghost" id="new-order-btn">Yana xabar yuborish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-name">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3C12 3 7.5 7.2 7.5 11.1C7.5 13.806 9.514 16 12 16C14.486 16 16.5 13.806 16.5 11.1C16.5 7.2 12 3 12 3Z" fill="#C97B84" fill-opacity="0.25" stroke="#C97B84" stroke-width="1.2"/>
+              <path d="M12 8C12 8 9.5 10.4 9.5 12.5C9.5 13.88 10.62 15 12 15C13.38 15 14.5 13.88 14.5 12.5C14.5 10.4 12 8 12 8Z" fill="#C97B84"/>
+              <path d="M6 20H18" stroke="#C97B84" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Sevinch</span>
+        </div>
+        <p class="footer-tagline">Ayollar go'zalligi uchun tanlangan kosmetika va parvarish mahsulotlari.</p>
+        <p class="footer-copy">&copy; 2026 Sevinch. Barcha huquqlar himoyalangan.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Bo'limlar</p>
+        <ul class="footer-links">
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#mahsulotlar">Mahsulotlar</a></li>
+          <li><a href="#afzalliklar">Afzalliklar</a></li>
+          <li><a href="#aloqa">Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Mahsulotlar</p>
+        <ul class="footer-links">
+          <li><a href="#mahsulotlar" data-footer-filter="krem">Yuz kremlari</a></li>
+          <li><a href="#mahsulotlar" data-footer-filter="pardoz">Pardoz vositalari</a></li>
+          <li><a href="#mahsulotlar" data-footer-filter="soch">Soch parvarishi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Aloqa</p>
+        <ul class="footer-links">
+          <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+          <li><span class="footer-muted">Har kuni: 9:00 — 21:00</span></li>
+          <li><span class="footer-muted">O'zbekiston bo'ylab yetkazib berish</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Sevinch — go'zallik sizdan boshlanadi.</p>
+      <button class="back-to-top" id="back-to-top" aria-label="Yuqoriga qaytish">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        <span>Yuqoriga</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-label="Savatcha">
+      <div class="cart-header">
+        <h3 class="cart-title">Savatchangiz</h3>
+        <button class="cart-close" id="cart-close" aria-label="Savatchani yopish">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="cart-body" id="cart-items">
+        <div class="cart-empty" id="cart-empty">
+          <div class="cart-empty-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/></svg>
+          </div>
+          <p class="cart-empty-title">Savatchangiz bo'sh</p>
+          <p class="cart-empty-text">Yoqgan mahsulotingizni tanlang va savatchaga qo'shing.</p>
+          <a class="btn btn-primary" href="#mahsulotlar" id="cart-empty-shop">Xaridni boshlash</a>
+        </div>
+      </div>
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-total-row">
+          <span>Jami:</span>
+          <span class="cart-total" id="cart-total">0 so'm</span>
+        </div>
+        <p class="cart-footer-note">Buyurtmani rasmiylashtirish uchun ma'lumotlaringizni qoldiring.</p>
+        <button class="btn btn-primary btn-full" id="cart-checkout">Buyurtma berish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
